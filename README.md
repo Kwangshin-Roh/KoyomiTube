@@ -6,7 +6,11 @@ Android 8.0 이상에서 사용하는 YouTube 웹 플레이어입니다. 재생 
 
 ## 설치
 
-[최신 배포 페이지](https://github.com/Kwangshin-Roh/KoyomiTube/releases/latest)의 **Assets**에서 `.apk` 파일을 다운로드합니다. 이전 Floe와 앱 ID가 같습니다. 테스트 서명된 개인용 배포본입니다.
+[**최신 APK 다운로드**](https://github.com/Kwangshin-Roh/KoyomiTube/releases/latest/download/KoyomiTube.apk) · [버전 정보와 소스](https://github.com/Kwangshin-Roh/KoyomiTube/releases/latest)
+
+`KoyomiTube.apk`를 내려받아 설치하세요. 이전 Floe와 앱 ID가 같습니다. 테스트 서명된 개인용 배포본입니다.
+
+새 버전을 배포할 때는 최신 릴리스에 `KoyomiTube.apk`라는 이름으로 설치 파일을 첨부해야 위 다운로드 주소가 유지됩니다.
 
 ## 빌드
 
