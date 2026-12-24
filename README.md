@@ -6,11 +6,11 @@ Android 8.0 이상에서 사용하는 YouTube 웹 플레이어입니다. 재생 
 
 ## 설치
 
-저장소 접근 권한이 있는 GitHub 계정으로 로그인한 후 Releases에서 KoyomiTube-1.3.apk를 다운로드합니다. 이전 Floe와 앱 ID가 같습니다. 테스트 서명된 개인용 배포본입니다.
+[최신 배포 페이지](https://github.com/Kwangshin-Roh/KoyomiTube/releases/latest)의 **Assets**에서 `.apk` 파일을 다운로드합니다. 이전 Floe와 앱 ID가 같습니다. 테스트 서명된 개인용 배포본입니다.
 
 ## 빌드
 
-Windows PowerShell 7에서 Android SDK Platform 37.0, Build Tools 36.0.0, JDK를 준비하고 이 폴더에서 아래 명령을 실행합니다.
+Windows PowerShell 7에서 Android SDK Platform 37.0, Build Tools 36.0.0, JDK를 준비하고 해당 버전의 `KoyomiTube-버전-source.zip`을 풀어 그 폴더에서 아래 명령을 실행합니다.
 
 ~~~powershell
 ./build.ps1
